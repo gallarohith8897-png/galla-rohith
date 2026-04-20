@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-magenta-500: #ff00ff;
+  --color-magenta-400: #ff66ff;
+  --color-magenta-600: #cc00cc;
+}
